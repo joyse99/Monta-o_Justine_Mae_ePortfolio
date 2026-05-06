@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Portfolio | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo">E-Portfolio<span>.</span></a>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="ojt.html">OJT Profile</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="reports.html">Reports</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div class="section-tag">My Work</div>
+      <h1 class="section-title">Project <em>Portfolio</em></h1>
+      <div class="divider"></div>
+      <p class="section-desc">A collection of projects built during my OJT and academic journey.</p>
+    </div>
+
+    <!-- PORTFOLIO GRID -->
+    <section class="content-section" style="padding-top: 1rem;">
+      <div class="portfolio-grid">
+
+        <div class="project-card fade-up">
+          <img src="photos/gal1.jfif" alt="Library Circulation System" class="project-img" />
+          <div class="project-body">
+            <h3>Library Circulation System</h3>
+            <p>Managed book check-outs and returns using the Library System, issued library cards, and handled overdue fine inquiries. Processed patron requests with accuracy and efficiency to ensure smooth library operations.</p>
+            <div class="tools-list">
+              <span class="tool-tag">📚 Library</span>
+              <span class="tool-tag">🔖 Scanning</span>
+              <span class="tool-tag">💾 Database</span>
+              <span class="tool-tag">👥 Service</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up">
+          <img src="photos/gal2.jfif" alt="Internet Laboratory Management" class="project-img" />
+          <div class="project-body">
+            <h3>Internet Laboratory Management</h3>
+            <p>Assisted patrons with digital research and managed computer unit reservations. Provided technical support for accessing digital resources and troubleshot connectivity issues to enable students to conduct effective research.</p>
+            <div class="tools-list">
+              <span class="tool-tag">🚪 Gateway</span>
+              <span class="tool-tag">🔧 Network</span>
+              <span class="tool-tag">💻 Resources</span>
+              <span class="tool-tag">🤝 Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up">
+          <img src="photos/gal3.jfif" alt="Thesis Archive & Cataloging" class="project-img" />
+          <div class="project-body">
+            <h3>Thesis Archive & Cataloging</h3>
+            <p>Cataloged newly submitted manuscripts and assisted researchers in locating materials in both physical and digital archives. Organized thesis materials systematically to improve accessibility and research efficiency for academic community.</p>
+            <div class="tools-list">
+              <span class="tool-tag">📑 Cataloging</span>
+              <span class="tool-tag">🗂️ Archives</span>
+              <span class="tool-tag">🔍 Organization</span>
+              <span class="tool-tag">📖 Research</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end .portfolio-grid -->
+
+      <!-- =====================
+           PDF DOCUMENTATION SECTION
+      ===================== -->
+      <div class="pdf-section-header fade-up">
+        <div class="section-tag">Documentation</div>
+        <h2 class="section-title">Project <em>Reports &amp; Docs</em></h2>
+        <div class="divider"></div>
+        <p class="section-desc">
+          Click each file to view your PDF documents from your OJT and academic work.
+        </p>
+      </div>
+
+      <!-- 3×2 PDF GRID -->
+      <div class="pdf-grid">
+
+        <!-- PDF Card 1 -->
+        <div class="pdf-card fade-up" data-pdf="project1.pdf" data-title="Requirements for OJT" style="border-left: 5px solid var(--accent);">
+          <div class="pdf-card-icon">📋</div>
+          <div class="pdf-card-content">
+            <h3>Requirements for OJT</h3>
+            <p>Official requirements and guidelines for the OJT program completion.</p>
+          </div>
+          <button class="view-btn">
+            <span class="btn-icon">→</span> View File
+          </button>
+        </div>
+
+        <!-- PDF Card 2 -->
+        <div class="pdf-card fade-up" data-pdf="resume.pdf" data-title="Professional Resume" style="border-left: 5px solid #a06b58;">
+          <div class="pdf-card-icon">📄</div>
+          <div class="pdf-card-content">
+            <h3>Professional Resume</h3>
+            <p>Comprehensive CV with education, skills, and professional experience.</p>
+          </div>
+          <button class="view-btn">
+            <span class="btn-icon">→</span> View File
+          </button>
+        </div>
+
+        <!-- PDF Card 3 -->
+        <div class="pdf-card fade-up" data-pdf="progress.pdf" data-title="Progress Report" style="border-left: 5px solid var(--sand);">
+          <div class="pdf-card-icon">📊</div>
+          <div class="pdf-card-content">
+            <h3>Progress Report</h3>
+            <p>Detailed documentation of milestones and progress throughout the OJT period.</p>
+          </div>
+          <button class="view-btn">
+            <span class="btn-icon">→</span> View File
+          </button>
+        </div>
+
+        <!-- PDF Card 4 -->
+        <div class="pdf-card fade-up" data-pdf="accomplishment.pdf" data-title="Accomplishment Report" style="border-left: 5px solid var(--accent2);">
+          <div class="pdf-card-icon">🏆</div>
+          <div class="pdf-card-content">
+            <h3>Accomplishment Report</h3>
+            <p>Summary of achievements and key accomplishments completed during the training.</p>
+          </div>
+          <button class="view-btn">
+            <span class="btn-icon">→</span> View File
+          </button>
+        </div>
+
+      </div><!-- end .pdf-grid -->
+
+    </section>
+
+    <!-- PDF MODAL (single instance) -->
+    <div id="pdfModal" class="pdf-modal">
+      <div class="pdf-modal-overlay"></div>
+      <div class="pdf-modal-container">
+        <div class="pdf-modal-header">
+          <h3 id="modalTitle">Document Title</h3>
+          <button class="close-btn" aria-label="Close modal">
+            <span>&times;</span>
+          </button>
+        </div>
+        <div class="pdf-modal-body">
+          <iframe id="pdfViewer" title="PDF Viewer"></iframe>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end .page-wrapper -->
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Justine Mae P. Montaño · <a href="resume.html">View Resume</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Portfolio | Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(30,20,15,0.92);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: var(--radius);
+      box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 1.5rem; right: 1.5rem;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      border: none;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .lightbox-caption {
+      position: fixed;
+      bottom: 2rem; left: 50%;
+      transform: translateX(-50%);
+      color: rgba(255,255,255,0.75);
+      font-size: 0.88rem;
+      background: rgba(0,0,0,0.4);
+      padding: 0.5rem 1.25rem;
+      border-radius: 50px;
+      backdrop-filter: blur(8px);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo">E-Portfolio<span>.</span></a>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="ojt.html">OJT Profile</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="reports.html">Reports</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div class="section-tag">Captured Moments</div>
+      <h1 class="section-title">OJT <em>Gallery</em></h1>
+      <div class="divider"></div>
+      <p class="section-desc">A visual journey through my training — the people, places, and moments that made it memorable.</p>
+    </div>
+
+    <!-- GALLERY GRID -->
+    <section class="content-section" style="padding-top: 1rem;">
+      <div class="gallery-grid">
+
+        <div class="gallery-item fade-up" data-caption="First day at the office">
+          <img src="photos/gal1.jfif" alt="First day at the office" />
+          <div class="gallery-item-overlay"><span>First day at the office</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Library Disk">
+          <img src="photos/gal2.jfif" alt="Library Disk" />
+          <div class="gallery-item-overlay"><span>Library Disk</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Arrange the cable wire">
+          <img src="photos/gal3.jfif" alt="Arrange the cable wire" />
+          <div class="gallery-item-overlay"><span>Arrange the cable wire</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Sprint planning session">
+          <img src="photos/gal4.jfif" alt="Sprint planning session" />
+          <div class="gallery-item-overlay"><span>Scanning the Library Card</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Library Area">
+          <img src="photos/gal5.jfif" alt="Lunch Library Area" />
+          <div class="gallery-item-overlay"><span>Library Area</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="With my co-ojt's">
+          <img src="photos/gal7.jfif" alt="With my co-ojt's" />
+          <div class="gallery-item-overlay"><span>With my co-ojt's</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="With my Library Fam">
+          <img src="photos/gal8.jfif" alt="With my Library Fam" />
+          <div class="gallery-item-overlay"><span>With my Library Fam</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Encoding some files">
+          <img src="photos/gal9.jfif" alt="Encoding some files" />
+          <div class="gallery-item-overlay"><span>Encoding some files</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Selfie with them">
+          <img src="photos/gal10.jfif" alt="Selfie with themy" />
+          <div class="gallery-item-overlay"><span>Selfie with them</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Write something here">
+          <img src="photos/gal11.jfif" alt="Write something here" />
+          <div class="gallery-item-overlay"><span>Write something here</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Arrange the cable wires">
+          <img src="photos/gal12.jfif" alt="Arrange the cable wires" />
+          <div class="gallery-item-overlay"><span>Arrange the cable wires</span></div>
+        </div>
+
+        <div class="gallery-item fade-up" data-caption="Last day at the office 🥺">
+          <img src="photos/gal13.jfif" alt="Last day at the office" />
+          <div class="gallery-item-overlay"><span>Last day at the office 🥺</span></div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img src="" alt="" id="lightboxImg" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Justine Mae Montaño · <a href="resume.html">View Resume</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Lightbox functionality
+    const lightbox        = document.getElementById('lightbox');
+    const lightboxImg     = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose   = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const img     = item.querySelector('img');
+        const caption = item.getAttribute('data-caption');
+        lightboxImg.src       = img.src;
+        lightboxImg.alt       = img.alt;
+        lightboxCaption.textContent = caption;
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  </script>
+</body>
+</html>

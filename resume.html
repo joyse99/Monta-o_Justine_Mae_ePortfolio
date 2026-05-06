@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Portfolio | Resume</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo">E-Porfolio<span>.</span></a>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="ojt.html">OJT Profile</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="reports.html">Reports</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div class="section-tag">Professional Profile</div>
+      <h1 class="section-title">My <em>Resume</em></h1>
+      <div class="divider"></div>
+      <p class="section-desc">A snapshot of my education, experience, and contact details.</p>
+    </div>
+
+    <!-- RESUME LAYOUT -->
+    <section class="content-section" style="padding-top: 1rem;">
+      <div class="resume-layout">
+
+        <!-- SIDEBAR -->
+        <div class="resume-sidebar fade-up">
+
+          <!-- Profile card -->
+          <div class="glass-card" style="text-align:center; margin-bottom: 1.5rem;">
+            <img src="profile.jpg" alt="Profile" style="width:100px; height:100px; border-radius:50%; object-fit:cover; margin:0 auto 1rem; display:block; filter:saturate(0.85) sepia(0.1);" />
+            <h3 style="font-family:var(--serif); font-size:1.3rem; color:var(--dark);">Justine Mae P. Montaño</h3>
+            <p style="font-size:0.82rem; color:var(--accent2); font-weight:500; margin-top:0.25rem;">BSIT · Web Developer</p>
+          </div>
+
+          <!-- Contact -->
+          <div class="glass-card" style="margin-bottom: 1.5rem;">
+            <h4 style="font-family:var(--serif); font-size:1rem; color:var(--dark); margin-bottom:1rem;">Contact</h4>
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="c-icon">📧</span>
+                <span>justinemaepena6@email.com</span>
+              </div>
+              <div class="contact-item">
+                <span class="c-icon">📱</span>
+                <span>+63 912 345 6789</span>
+              </div>
+              <div class="contact-item">
+                <span class="c-icon">📍</span>
+                <span>Caminawit, San Jose, Occidental Mindoro, Philippines</span>
+              </div>
+              <div class="contact-item">
+                <span class="c-icon">🌐</span>
+                <span>justinemaepena6.dev</span>
+              </div>
+              <div class="contact-item">
+                <span class="c-icon">💼</span>
+                <span>linkedin.com/in/justinemaepena6</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- View Resume button -->
+          <a href="resume.pdf" target="_blank" class="download-btn" style="border-radius: var(--radius); display:flex; text-decoration:none; justify-content:center;">
+            👁 View Resume
+          </a>
+
+        </div>
+
+        <!-- MAIN RESUME CONTENT -->
+        <div id="resumeContent">
+
+          <!-- Education -->
+          <div class="fade-up" style="margin-bottom: 2.5rem;">
+            <h3 class="resume-section-title">Education</h3>
+            <div class="resume-entry">
+              <h4>Bachelor of Science in Information Technology</h4>
+              <span>2023 – Present · Occidental Mindoro State College</span>
+              <p> </p>
+            </div>
+            <div class="resume-entry">
+              <h4>Senior High School — HUMSS Strand</h4>
+              <span>2018 – 2020 · San Jose National High School</span>
+              <p> .</p>
+            </div>
+          </div>
+
+          <!-- OJT Experience -->
+          <div class="fade-up" style="margin-bottom: 2.5rem;">
+            <h3 class="resume-section-title">OJT Experience</h3>
+            <div class="resume-entry">
+              <h4>OMSC Intern — Labangan SJOM</h4>
+              <span>February – May 2026 · Caminawit, San Jose, Occidental Mindoro, Philippines</span>
+              <p>Assisted in the development and maintenance of web applications, collaborated with team members, and participated in code reviews. Completed 480 hours of training.</p>
+            </div>
+          </div>
+
+          <!-- Technical Skills -->
+          <div class="fade-up" style="margin-bottom: 2.5rem;">
+            <h3 class="resume-section-title">Technical Skills</h3>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">HTML / CSS</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">JavaScript</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">PHP / Laravel</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">MySQL</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">React (Basic)</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">Python</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">Git / GitHub</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">Figma</span>
+              <span class="tool-tag" style="font-size:0.82rem; padding:0.4rem 0.9rem;">REST APIs</span>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="fade-up" style="margin-bottom: 2.5rem;">
+            <h3 class="resume-section-title">Soft Skills</h3>
+            <div class="resume-entry">
+              <ul style="list-style: disc; padding-left: 1.25rem; color: var(--brown); font-size: 0.88rem; line-height: 2;">
+                <li>Communication Skills</li>
+                <li>Adaptability</li>
+                <li>Fast Learner</li>
+                 <li>Teamwork</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Awards 
+          <div class="fade-up" style="margin-bottom: 2.5rem;">
+            <h3 class="resume-section-title">Awards & Certifications</h3>
+            <div class="resume-entry">
+              <h4>Best OJT Trainee — TechVenture Inc.</h4>
+              <span>August 2024</span>
+              <p>Recognized for outstanding performance, proactive attitude, and quality of deliverables during the training period.</p>
+            </div>
+            <div class="resume-entry">
+              <h4>Google IT Support Professional Certificate</h4>
+              <span>Coursera · 2023</span>
+            </div>
+            <div class="resume-entry">
+              <h4>Best Capstone Project — Web Category</h4>
+              <span>PUP IT Department · 2023</span>
+            </div>
+          </div> -->
+
+          <!-- Extracurriculars 
+          <div class="fade-up">
+            <h3 class="resume-section-title">Organizations & Extracurriculars</h3>
+            <div class="resume-entry">
+              <h4>Vice President for Technical Affairs — CS Society</h4>
+              <span>2022 – 2024 · Occidental Mindoro State College</span>
+              <p>Led technical workshops, hackathons, and coding bootcamps for 200+ student members.</p>
+            </div>
+          </div>-->
+
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Justine Mae P. Montaño · <a href="resume.pdf" target="_blank" style="color:var(--accent2); font-weight:500;">View Resume</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

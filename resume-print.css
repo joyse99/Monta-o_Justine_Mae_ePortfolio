@@ -1,0 +1,156 @@
+/* ===========================
+   RESUME PRINT STYLES
+   resume-print.css
+   Loaded only when printing /
+   saving as PDF
+=========================== */
+
+@media print {
+
+  /* ── Page setup ── */
+  @page {
+    size: A4 portrait;
+    margin: 1.8cm 1.5cm;
+  }
+
+  /* ── Reset / base ── */
+  *, *::before, *::after {
+    box-sizing: border-box !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #3d2e26 !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 10pt !important;
+    line-height: 1.6 !important;
+    opacity: 1 !important;           /* override fade-in JS */
+  }
+
+  /* Remove grain overlay */
+  body::before { display: none !important; }
+
+  /* ── Hide everything except resume content ── */
+  nav,
+  .page-hero,
+  .resume-sidebar,
+  footer,
+  #page-transition,
+  .hamburger {
+    display: none !important;
+  }
+
+  /* ── Page wrapper & section ── */
+  .page-wrapper  { padding-top: 0 !important; }
+  .content-section {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* ── Resume layout: single column for print ── */
+  .resume-layout {
+    display: block !important;
+  }
+
+  /* ── Inject a compact header at the top ── */
+  #resumeContent::before {
+    content: "Justine Mae P. Montaño";
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 26pt;
+    font-weight: 300;
+    color: #3d2e26;
+    border-bottom: 2px solid #d4c4b0;
+    padding-bottom: 0.4cm;
+    margin-bottom: 0.5cm;
+  }
+
+  /* Sub-header line (role + contacts) */
+  #resumeContent::after {
+    content: "BSIT · Web Developer  |  justinmaepena6@email.com  |  +6392 6609 1981  |  Caminawit, San Jose, Occidental Mindoro  |  justinemaepena6.dev";
+    display: block;
+    font-size: 8.5pt;
+    color: #a06b58;
+    letter-spacing: 0.4px;
+    margin-bottom: 0.7cm;
+  }
+
+  /* ── Fade-up: make all visible ── */
+  .fade-up {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* ── Section titles ── */
+  .resume-section-title {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: 13pt !important;
+    font-weight: 600 !important;
+    color: #3d2e26 !important;
+    border-bottom: 1.5px solid #e8ddd0 !important;
+    padding-bottom: 3pt !important;
+    margin-bottom: 8pt !important;
+    margin-top: 0 !important;
+  }
+
+  /* ── Resume entries ── */
+  .resume-entry {
+    margin-bottom: 10pt !important;
+    page-break-inside: avoid;
+  }
+
+  .resume-entry h4 {
+    font-size: 10.5pt !important;
+    font-weight: 600 !important;
+    color: #3d2e26 !important;
+    margin-bottom: 1pt !important;
+  }
+
+  .resume-entry span {
+    font-size: 8.5pt !important;
+    color: #a06b58 !important;
+    font-weight: 500 !important;
+    display: block !important;
+    margin-bottom: 2pt !important;
+  }
+
+  .resume-entry p {
+    font-size: 9.5pt !important;
+    color: #8b6f5e !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+  }
+
+  /* ── Skill tags ── */
+  .tool-tag {
+    font-size: 8pt !important;
+    padding: 2pt 7pt !important;
+    background: #e8ddd0 !important;
+    color: #8b6f5e !important;
+    border-radius: 50px !important;
+    border: 1px solid #d4c4b0 !important;
+    display: inline-block !important;
+    margin: 2pt !important;
+  }
+
+  /* ── Section spacing ── */
+  [style*="margin-bottom: 2.5rem"] {
+    margin-bottom: 14pt !important;
+  }
+
+  /* ── Avoid page breaks inside sections ── */
+  .resume-entry,
+  .resume-section-title {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  /* Prevent orphaned headings */
+  .resume-section-title {
+    page-break-after: avoid;
+  }
+
+}
